@@ -1,6 +1,6 @@
 ## Hi, I'm Abby 👋
 
-I build **AI products alongside the people who use them**: Forward Deployed Engineering, AI Products and Product Management, based in Vancouver, BC. My background in operations, digital strategy and IT support shapes how I work: start from the frontline workflow, then ship something that fits it.
+I work in **Product Management & AI Products**, building AI products alongside the people who use them, sometimes hands-on as a Forward Deployed Engineer. Based in Vancouver, BC. My background in operations, digital strategy and IT support shapes how I work: start from the frontline workflow, then ship something that fits it.
 
 ### 🔭 What I'm working on
 - **Forward Deployed Engineer at Vinmec** – embedded with a general surgery department, mapping paper-to-EMR workflows and building a smart-form prototype that cut manual entry for ~26% of fields and summarizes patient trends with a local LLM.

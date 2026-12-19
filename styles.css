@@ -576,6 +576,13 @@ li.edu-item {
     margin-bottom: 30px;
 }
 
+.approach-block .role-dates {
+    display: block;
+    font-size: 0.85rem;
+    font-style: normal;
+    color: #5a6660;
+}
+
 .approach-block p {
     font-size: 1rem;
     line-height: 1.5;

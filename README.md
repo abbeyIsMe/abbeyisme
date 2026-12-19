@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Abby 👋
 
-<!--
-**abbeyIsMe/abbeyisme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in **Product Management & AI Products**, based in Vancouver, BC. My background in operations, digital strategy and IT support shapes how I build products: start from the people using them, then work with the technical team to ship something that fits.
 
-Here are some ideas to get you started:
+### 🔭 What I'm working on
+- **TalentScreen AI** – an AI recruitment assistant with LLM-based scoring, rubric evaluation and bilingual OCR, built in the Vingroup & VinUni "AI Thực Chiến" program. I'm the PO/PM and QA: product docs, user research, backlog and testing. [Live demo](https://talentscreenai.duckdns.org) (code is confidential)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 What I bring
+- **Product & BA:** user research, requirements, backlog management, UX wireframes, QA
+- **Project coordination:** agile sprints, Gantt charts, risk registers, stakeholder mapping (Google Project Management Certificate)
+- **Technical:** Python, LangGraph, LLMs, HTML/CSS/JavaScript, SQL, Bash; Diploma of Computer Science
+
+### 🌐 Find me
+- Portfolio: [abbeyisme.github.io/abbeyisme](https://abbeyisme.github.io/abbeyisme/)
+- Email: [hoangphuonganhho@gmail.com](mailto:hoangphuonganhho@gmail.com)

@@ -576,11 +576,166 @@ li.edu-item {
     margin-bottom: 30px;
 }
 
-.approach-block .role-dates {
-    display: block;
-    font-size: 0.85rem;
+.role-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #c9d3ce;
+}
+
+.role-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+    font: inherit;
+    text-align: left;
+    color: #5a6660;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.role-tab:hover {
+    color: #1a2420;
+    background: rgba(46, 94, 66, 0.06);
+}
+
+.role-tab[aria-selected="true"] {
+    color: #1a2420;
+    border-bottom-color: #2e5e42;
+}
+
+.role-tab:focus-visible {
+    outline: 2px solid #2e5e42;
+    outline-offset: 2px;
+}
+
+.role-tab-org {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.role-tab-dates {
+    font-size: 0.8rem;
+}
+
+.role-panel {
+    min-height: 19rem;
+    touch-action: pan-y;
+}
+
+.role-panel:focus-visible {
+    outline: 2px solid #2e5e42;
+    outline-offset: 4px;
+}
+
+.role-title {
+    font-size: 1.2rem;
+    margin: 0 0 4px;
+    color: #1a2420;
+}
+
+.role-panel .role-meta {
+    font-size: 0.9rem;
     font-style: normal;
     color: #5a6660;
+    margin: 0 0 1rem;
+}
+
+.role-panel ul {
+    margin-bottom: 1.5rem;
+}
+
+.role-panel li {
+    margin-bottom: 0.4rem;
+}
+
+.role-panel:not([hidden]) {
+    animation: role-slide-next 0.35s ease;
+}
+
+.role-panel.from-prev:not([hidden]) {
+    animation-name: role-slide-prev;
+}
+
+@keyframes role-slide-next {
+    from { opacity: 0; transform: translateX(24px); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes role-slide-prev {
+    from { opacity: 0; transform: translateX(-24px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .role-panel:not([hidden]) {
+        animation: none;
+    }
+}
+
+.role-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 1.5rem;
+}
+
+.role-nav-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #2e5e42;
+    background: none;
+    color: #2e5e42;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.role-nav-btn:hover {
+    background: #2e5e42;
+    color: #fff;
+}
+
+.role-nav-btn:focus-visible {
+    outline: 2px solid #2e5e42;
+    outline-offset: 2px;
+}
+
+.role-counter {
+    font-size: 0.9rem;
+    color: #5a6660;
+    min-width: 3em;
+    text-align: center;
+}
+
+.volunteering {
+    font-size: 0.9rem;
+    color: #5a6660;
+    margin: 0 0 1.5rem;
+}
+
+@media (max-width: 619px) {
+    .role-tabs {
+        display: flex;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+    .role-tab {
+        flex: 0 0 auto;
+    }
+    .role-panel {
+        min-height: 0;
+    }
 }
 
 .approach-block p {

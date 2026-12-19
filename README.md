@@ -1,9 +1,9 @@
 ## Hi, I'm Abby 👋
 
-I work in **Product Management & AI Products**, based in Vancouver, BC. My background in operations, digital strategy and IT support shapes how I build products: start from the people using them, then work with the technical team to ship something that fits.
+I build **AI products alongside the people who use them**: Forward Deployed Engineering, AI Products and Product Management, based in Vancouver, BC. My background in operations, digital strategy and IT support shapes how I work: start from the frontline workflow, then ship something that fits it.
 
 ### 🔭 What I'm working on
-- **Forward Deployed Engineer at Vinmec** – building an AI assistant with the team on site.
+- **Forward Deployed Engineer at Vinmec** – embedded with a general surgery department, mapping paper-to-EMR workflows and building a smart-form prototype that cut manual entry for ~26% of fields and summarizes patient trends with a local LLM.
 - **TalentScreen AI** – an AI recruitment assistant with LLM-based scoring, rubric evaluation and bilingual OCR, built in the AI In Action Program – Vingroup & VinUni. I'm the PO/PM and QA: product docs, user research, backlog and testing. [Live demo](https://talentscreenai.duckdns.org) (code is confidential)
 
 ### 🧰 What I bring

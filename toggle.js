@@ -244,3 +244,69 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    const tabs = Array.from(document.querySelectorAll('.role-tab'));
+    if (!tabs.length) return;
+    const counter = document.querySelector('.role-counter');
+    let current = tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
+    if (current < 0) current = 0;
+
+    function select(index, focus) {
+        const next = (index + tabs.length) % tabs.length;
+        const backwards = index < current;
+        tabs.forEach((t, i) => {
+            const on = i === next;
+            const panel = document.getElementById(t.getAttribute('aria-controls'));
+            t.setAttribute('aria-selected', on);
+            t.tabIndex = on ? 0 : -1;
+            panel.classList.toggle('from-prev', on && backwards);
+            panel.hidden = !on;
+        });
+        current = next;
+        if (counter) counter.textContent = (next + 1) + ' / ' + tabs.length;
+        if (focus) tabs[next].focus();
+        tabs[next].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+
+    tabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => select(i, false));
+        tab.addEventListener('keydown', (e) => {
+            let next = null;
+            if (e.key === 'ArrowRight') next = i + 1;
+            else if (e.key === 'ArrowLeft') next = i - 1;
+            else if (e.key === 'Home') next = 0;
+            else if (e.key === 'End') next = tabs.length - 1;
+            if (next !== null) {
+                e.preventDefault();
+                select(next, true);
+            }
+        });
+    });
+
+    const prev = document.querySelector('.role-prev');
+    const nextBtn = document.querySelector('.role-next');
+    if (prev) prev.addEventListener('click', () => select(current - 1, false));
+    if (nextBtn) nextBtn.addEventListener('click', () => select(current + 1, false));
+
+    // Swipe left/right on the role details to move between roles
+    let startX = null;
+    let startY = null;
+    document.querySelectorAll('.role-panel').forEach((panel) => {
+        panel.addEventListener('pointerdown', (e) => {
+            if (e.pointerType === 'mouse') return;
+            startX = e.clientX;
+            startY = e.clientY;
+        });
+        panel.addEventListener('pointerup', (e) => {
+            if (startX === null) return;
+            const dx = e.clientX - startX;
+            const dy = e.clientY - startY;
+            startX = null;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+                select(dx < 0 ? current + 1 : current - 1, false);
+            }
+        });
+        panel.addEventListener('pointercancel', () => { startX = null; });
+    });
+});

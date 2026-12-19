@@ -51,15 +51,57 @@
 
                 <div class="experience-text">
 
-                    <div class="approach-block">
-                        <!-- <h3>👨‍💻 Technical Experience</h3> -->
-                        <p>Web Developer – Digital Strategy | BridgesPro Connect</p>
+                    <div class="role-tabs" role="tablist" aria-label="Roles">
+                        <button class="role-tab" role="tab" id="tab-vinmec" aria-controls="panel-vinmec" aria-selected="true">
+                            <span class="role-tab-org">Vinmec</span>
+                            <span class="role-tab-dates">Nov 2026 – Present</span>
+                        </button>
+                        <button class="role-tab" role="tab" id="tab-ai-in-action" aria-controls="panel-ai-in-action" aria-selected="false" tabindex="-1">
+                            <span class="role-tab-org">AI In Action</span>
+                            <span class="role-tab-dates">Sep 2026 – Dec 2026</span>
+                        </button>
+                        <button class="role-tab" role="tab" id="tab-bridgespro" aria-controls="panel-bridgespro" aria-selected="false" tabindex="-1">
+                            <span class="role-tab-org">BridgesPro Connect</span>
+                            <span class="role-tab-dates">Jun 2025 – Present</span>
+                        </button>
+                        <button class="role-tab" role="tab" id="tab-pho37" aria-controls="panel-pho37" aria-selected="false" tabindex="-1">
+                            <span class="role-tab-org">Pho 37</span>
+                            <span class="role-tab-dates">2022 – Jun 2026</span>
+                        </button>
+                    </div>
+
+                    <div class="role-panel" role="tabpanel" id="panel-vinmec" aria-labelledby="tab-vinmec" tabindex="0">
+                        <h2 class="role-title">Forward Deployed Engineer</h2>
+                        <p class="role-meta">Vinmec · Nov 2026 – Present</p>
+                        <ul>
+                            <li>Embedded with a general surgery department; shadowed doctors and nurses to map paper-to-EMR workflows</li>
+                            <li>Built a smart-form prototype: cross-form autofill and ID scanning removed manual entry for ~26% of ~300 fields</li>
+                            <li>Summarized patient trajectories from hand-entered vitals, meds, and labs with a local LLM; every point cites its source</li>
+                            <li>Pivoted the product on clinician feedback and pitched a 4-week ward pilot to hospital leadership</li>
+                        </ul>
+                    </div>
+                    <div class="role-panel" role="tabpanel" id="panel-ai-in-action" aria-labelledby="tab-ai-in-action" tabindex="0" hidden>
+                        <h2 class="role-title">Business Analyst &amp; Developer</h2>
+                        <p class="role-meta">AI In Action Program – Vingroup &amp; VinUni · Sep 2026 – Dec 2026</p>
+                        <ul>
+                            <li>Researched AI-recruitment legal issues, case studies, and competitor failures to set product direction; interviewed HR staff and headhunters for real user insight</li>
+                            <li>Wrote the project charter, PRD, and product backlog; ran sprint planning and assigned tasks to a team of 4 in Trello</li>
+                            <li>Built the CV-screening AI pipeline with JD-based scoring rubrics; tested with real CVs and handled prompt-injection risk in the LLM pipeline</li>
+                            <li>Redesigned the role-based dashboard and workflows in Next.js with a responsive mobile experience</li>
+                        </ul>
+                    </div>
+                    <div class="role-panel" role="tabpanel" id="panel-bridgespro" aria-labelledby="tab-bridgespro" tabindex="0" hidden>
+                        <h2 class="role-title">Web Developer – Digital Strategy</h2>
+                        <p class="role-meta">BridgesPro Connect · Jun 2025 – Present</p>
                         <ul>
                             <li>Conducted a full website audit to assess usability, information architecture, and system performance</li>
                             <li>Designed UX wireframes and developed a sitemap to guide a platform redesign</li>
                             <li>Collaborated with the project coordinator and designers using Bitrix24, Gantt charts, and agile sprints</li>
                         </ul>
-                        <p>Operations Supervisor | Pho 37 Ltd</p>
+                    </div>
+                    <div class="role-panel" role="tabpanel" id="panel-pho37" aria-labelledby="tab-pho37" tabindex="0" hidden>
+                        <h2 class="role-title">Operations Supervisor</h2>
+                        <p class="role-meta">Pho 37 Ltd · 2022 – Jun 2026</p>
                         <ul>
                             <li>Reduced system downtime 20% by coordinating POS troubleshooting with vendor IT</li>
                             <li>Deployed and configured POS applications and attendance systems across locations</li>
@@ -68,36 +110,13 @@
                         </ul>
                     </div>
 
-                    <br>
-                    <div class="approach-block">
-                        <!-- <h3>💼 Leadership & Coordination Experience</h3> -->
-                        <!-- <p>Operations Supervisor | Pho 37 Ltd</p>
-                        <ul>
-                            <li>Coordinated shift operations at a 100+ seat restaurant</li>
-                            <li>Logged purchases and uploaded receipts using Expensify to support expense tracking</li>
-                            <li>Helped manage supply orders across 10+ product categories and tracked delivery status</li>
-                            <li>Resolved POS and online transaction issues; liaised with delivery platforms and vendors</li>
-                            <li>Trained new staff on workflow and order-handling; provided on-shift support and guidance</li>
-                            <li>Communicated effectively across front- and back-of-house teams to ensure smooth service</li>
-                        </ul> -->
-                        <p>Information Ambassador Volunteer | RBC Race for the Kids 2025</p>
-                        <ul>
-                            <li>Assisted 300+ participants during a 7,000+ attendee event with navigation, schedules, and inquiries</li>
-                            <li>Supported registration and donation forms, ensuring accuracy and clear communication</li>
-                            <li>Managed high-traffic areas during kit pick-up and coordinated distribution of donor rewards</li>
-                        </ul>
-                        <!-- <p>Event Support Volunteer | Vancouver Heritage Discovery Day 2025</p>
-                        <ul>
-                            <li>Guided 250+ visitors through historic properties</li>
-                            <li>Controlled visitor flow, answered questions, and supported event logistics</li>
-                        </ul>
-                        <p>Wedding Assistant | Private Event</p>
-                        <ul>
-                            <li>Assisted with logistics and vendor communication for a 40-guest wedding</li>
-                            <li>Ensured smooth operations in setting</li>
-                        </ul> -->
-
+                    <div class="role-nav">
+                        <button class="role-nav-btn role-prev" type="button" aria-label="Previous role">&#8249;</button>
+                        <span class="role-counter" aria-live="polite">1 / 4</span>
+                        <button class="role-nav-btn role-next" type="button" aria-label="Next role">&#8250;</button>
                     </div>
+
+                    <p class="volunteering"><strong>Volunteering:</strong> Information Ambassador Volunteer, RBC Race for the Kids (Jun 2025)</p>
 
                     <a class="Downloadbutton" href="AbbeyAssistantResume.pdf" target="_blank">Download My Full CV</a>
                 </div>

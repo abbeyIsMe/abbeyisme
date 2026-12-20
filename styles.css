@@ -718,12 +718,6 @@ li.edu-item {
     text-align: center;
 }
 
-.volunteering {
-    font-size: 0.9rem;
-    color: #5a6660;
-    margin: 0 0 1.5rem;
-}
-
 @media (max-width: 619px) {
     .role-tabs {
         display: flex;

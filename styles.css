@@ -917,6 +917,18 @@ li.edu-item {
     color: #fff;
 }
 
+.cv-alt-link {
+    display: inline-block;
+    margin: 4px 10px;
+    font-size: 14px;
+    color: inherit;
+    opacity: 0.8;
+}
+
+.cv-alt-link:hover {
+    opacity: 1;
+}
+
 
 /* Project Page*/
 
